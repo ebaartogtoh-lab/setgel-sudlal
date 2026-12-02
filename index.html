@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сэтгэл Зүйн Аялал - MBTI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="app">
+        <!-- Эхлэх дэлгэц -->
+        <div id="start-screen" class="screen active">
+            <h1>Үл Мэдэгдэх Аялал</h1>
+            <p>Таны гаргах шийдвэр бүр таны дотоод ертөнцийг илчилнэ. Аялалд бэлэн үү?</p>
+            <button id="start-btn" class="btn">Аяллыг эхлүүлэх</button>
+        </div>
+
+        <!-- Асуултын дэлгэц -->
+        <div id="quiz-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+            <div class="story-box">
+                <span id="scene-badge">Үзэгдэл 1</span>
+                <h2 id="question-text">Энд түүх гарч ирнэ...</h2>
+            </div>
+            <div id="options-container" class="options">
+                <!-- Сонголтууд JS-ээр энд нэмэгдэнэ -->
+            </div>
+        </div>
+
+        <!-- Үр дүнгийн дэлгэц -->
+        <div id="result-screen" class="screen">
+            <p class="subtitle">Таны дотоод зан төлөв:</p>
+            <h1 id="mbti-type">INTJ</h1>
+            <h3 id="mbti-title">Стратегич</h3>
+            <p id="mbti-desc">Тайлбар энд гарна...</p>
+            <button id="restart-btn" class="btn">Дахин аялах</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
